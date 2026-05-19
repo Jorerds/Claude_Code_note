@@ -22,7 +22,6 @@ irm https://claude.ai/install.ps1 | iex
 × Installation failed
 
 Failed to fetch version from https://downloads.claude.ai/claude-code-releases/latest: ECONNREFUSED
-
 ```
 
 这时候只需要配置一下临时代理即可：

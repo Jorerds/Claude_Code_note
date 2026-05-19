@@ -33,5 +33,3 @@ Please run /login · API Error: 401 invalid access token or token expired
   "hasCompletedOnboarding": true
 }
 ```
-
-
